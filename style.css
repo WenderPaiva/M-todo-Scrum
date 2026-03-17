@@ -1,0 +1,48 @@
+h1{ 
+    text-align: center;
+}
+.Conteiner{
+    text-align: center;
+}
+img{
+    width: 500px;
+    height: auto;
+}
+body { 
+    background-color: blanchedalmond;
+}
+p {
+    text-align: center;
+}
+.Conteiner2 {
+    text-align: center;
+}
+img {
+    width: 500px;
+    height: auto;
+}
+.Conteiner3 {
+    text-align: center;
+}
+img { 
+    width: 500px;
+    height: auto;
+}
+.Conteiner4 { 
+    text-align: center;
+}
+img { 
+    width: 500px;
+    height: auto;
+}
+.Conteiner5 { 
+    text-align: center;
+}
+img { 
+    width: 500px;
+    height: auto;
+}
+.Conteiner6 { 
+    display:  flex;
+    justify-content: center;
+}
